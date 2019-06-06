@@ -11,23 +11,25 @@ Per dur a terme aquesta pràctica, necessitarem l'IDE `netbeans v11.0`, amb l'in
 
 ![](https://github.com/mariocasanova/M5UF3_EAF4_mcasanova-/blob/master/2.png)
 
-**Classe Congres**
+**Classe EntradesTipus**
 
 ![](https://github.com/mariocasanova/M5UF3_EAF4_mcasanova-/blob/master/3.png)
 
-**Classe EntradesTipus**
+**Classe Esdeveniments**
 
 ![](https://github.com/mariocasanova/M5UF3_EAF4_mcasanova-/blob/master/4.png)
 
-**Classe Esdeveniments**
+**Classe Estants**
 
 ![](https://github.com/mariocasanova/M5UF3_EAF4_mcasanova-/blob/master/5.png)
 
-**Classe x**
+**Classe Fira**
 
 ![](https://github.com/mariocasanova/M5UF3_EAF4_mcasanova-/blob/master/6.png)
 
-**Classe x**
+---
+
+**Classe Palaus**
 
 ![](https://github.com/mariocasanova/M5UF3_EAF4_mcasanova-/blob/master/7.png)
 
